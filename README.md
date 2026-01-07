@@ -1,2 +1,2 @@
 # sinergiunesa.or.id
-Web
+Website Sinergi Unesa 2025
